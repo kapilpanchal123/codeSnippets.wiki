@@ -1,4 +1,4 @@
-<h1 style="background-color: gray; color: white; line-height: 100px; padding: 0 20px;">General Code Review Comments</h1>
+# General Code Review Comments
 
 >
 > #### 1. Use meaningful variable and function names: The variable/function names should accurately describe their purpose and intent. Avoid using generic names like "temp" or "foo" that don't provide enough context.
@@ -25,5 +25,3 @@
 >
 > #### 12. Encourage proper error handling and logging: Check if error handling mechanisms are in place and suggest improvements where necessary. Ensure that errors are appropriately logged or reported to aid in debugging and troubleshooting.
 >
-
-**Note: These comments serve as constructive feedback to improve the code quality, maintainability, and performance. The specific comments may vary depending on the programming language, project requirements, and your peer reviewer's expertise.**
